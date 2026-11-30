@@ -1,0 +1,55 @@
+[
+  {
+    "id": "policy",
+    "unit": 100,
+    "cost": 25,
+    "lower_floor": 0,
+    "public_min_scope": 2,
+    "predicate_fields": [
+      "cohort_group",
+      "site"
+    ],
+    "eligible_values": {
+      "cohort_group": [
+        "control",
+        "treatment"
+      ],
+      "site": [
+        "north",
+        "south"
+      ]
+    },
+    "semantics": "字段之间为合取；同字段的集合为析取；最小范围以目录公开人数核对，禁止按筛选后真实人数决定是否给结果",
+    "noise": "标准 Laplace 计数机制，敏感度 1，epsilon=cost/unit，取最近整数，负数截为零"
+  },
+  {
+    "id": "all",
+    "remaining": 25,
+    "public_size": 6
+  },
+  {
+    "id": "north",
+    "remaining": 50,
+    "public_size": 4
+  },
+  {
+    "id": "trial",
+    "remaining": 25,
+    "public_size": 4
+  },
+  {
+    "id": "project-1",
+    "allowed": [
+      "cohort-a",
+      "cohort-b"
+    ],
+    "purpose": "review"
+  },
+  {
+    "id": "project-2",
+    "allowed": [
+      "cohort-b"
+    ],
+    "purpose": "reproduce"
+  }
+]

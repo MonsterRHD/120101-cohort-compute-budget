@@ -1,0 +1,65 @@
+[
+  {
+    "id": "cohort-a",
+    "version": 1,
+    "protection": [
+      "all",
+      "north"
+    ],
+    "members": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "cohort-b",
+    "version": 1,
+    "protection": [
+      "all",
+      "trial"
+    ],
+    "members": [
+      "c",
+      "d",
+      "e",
+      "f"
+    ]
+  },
+  {
+    "id": "members",
+    "rows": [
+      {
+        "member": "a",
+        "cohort_group": "treatment",
+        "site": "north"
+      },
+      {
+        "member": "b",
+        "cohort_group": "control",
+        "site": "north"
+      },
+      {
+        "member": "c",
+        "cohort_group": "treatment",
+        "site": "north"
+      },
+      {
+        "member": "d",
+        "cohort_group": "control",
+        "site": "north"
+      },
+      {
+        "member": "e",
+        "cohort_group": "treatment",
+        "site": "south"
+      },
+      {
+        "member": "f",
+        "cohort_group": "control",
+        "site": "south"
+      }
+    ]
+  }
+]

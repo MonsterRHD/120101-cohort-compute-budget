@@ -1,0 +1,27 @@
+[
+  {
+    "id": "old-count",
+    "cohort": "cohort-a",
+    "version": 0,
+    "project": "project-1",
+    "result": 5,
+    "settled_at": 4
+  },
+  {
+    "id": "edition-2",
+    "cohort": "cohort-a",
+    "version": 2,
+    "remove": [
+      "a"
+    ],
+    "effective": 34
+  },
+  {
+    "id": "permission-update",
+    "project": "project-1",
+    "remove": [
+      "cohort-b"
+    ],
+    "effective": 35
+  }
+]
